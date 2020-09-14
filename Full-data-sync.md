@@ -6,11 +6,11 @@ In order to integrate a ScheduledTask for a full data sync, please follow the Sh
 
 ## Shopware6 ScheduledTask integration
 
-1. Define the [required exporter dependencies] (https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/exporter.xml)
+1. Check that the [**generic dependencies**] are defined for exporter to run succesfully (https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/exporter.xml)
 
 2. Create the [ExporterFull](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/ScheduledTask/ExporterFull.php) & [ExporterFullHandler](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/ScheduledTask/ExporterFullHandler.php) in **your project** integration layer. The [Boxalino\Exporter\ScheduledTask\ExporterFullHandlerAbstract](https://github.com/boxalino/exporter-shopware6/blob/master/src/ScheduledTask/ExporterFullHandlerAbstract.php) can be used as a parent if it fits your project requirements. 
 
-3. Declare the scheduled tasks (Shopware 6 standard) in the [DI XML](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/exporter.xml#L30)
+3. Declare the scheduled tasks (Shopware 6 standard) in the [DI XML](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/exporter/full.xml)
 
 4. Register the new tasks `` php bin/console scheduled-task:register ``
 5. Let the task manager run `` php bin/console scheduled-task:run ``
