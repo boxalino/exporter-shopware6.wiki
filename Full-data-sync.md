@@ -6,7 +6,7 @@ In order to integrate a ScheduledTask for a full data sync, please follow the Sh
 
 ## Shopware6 ScheduledTask integration
 
-1. Check that the [**generic dependencies**] are defined for exporter to run succesfully (https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/exporter.xml)
+1. Check that the [**generic dependencies**](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/exporter.xml) are defined for exporter to run succesfully 
 
 2. Create the [ExporterFull](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/ScheduledTask/ExporterFull.php) & [ExporterFullHandler](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/ScheduledTask/ExporterFullHandler.php) in **your project** integration layer. The [Boxalino\Exporter\ScheduledTask\ExporterFullHandlerAbstract](https://github.com/boxalino/exporter-shopware6/blob/master/src/ScheduledTask/ExporterFullHandlerAbstract.php) can be used as a parent if it fits your project requirements. 
 
