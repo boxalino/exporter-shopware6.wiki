@@ -4,6 +4,7 @@ This will allow for new products, new categories and new facet options to get sy
 In order to integrate a ScheduledTask for a full data sync, please follow the Shopware6 documentation or check the integration layer guidelines.
 
 
+## Shopware6 ScheduledTask integration
 ***
 
 
@@ -16,6 +17,7 @@ In order to integrate a ScheduledTask for a full data sync, please follow the Sh
 4. Register the new tasks `` php bin/console scheduled-task:register ``
 5. Let the task manager run `` php bin/console scheduled-task:run ``
 
+## CLI / Cron integration
 ***
 
 Alternatively, the repository allows to trigger the exporter via a command line.
