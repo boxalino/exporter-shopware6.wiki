@@ -5,8 +5,6 @@ In order to integrate a ScheduledTask for a full data sync, please follow the Sh
 
 
 ## Shopware6 ScheduledTask integration
-***
-
 
 1. Define the [required exporter dependencies] (https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/exporter.xml)
 
@@ -17,8 +15,8 @@ In order to integrate a ScheduledTask for a full data sync, please follow the Sh
 4. Register the new tasks `` php bin/console scheduled-task:register ``
 5. Let the task manager run `` php bin/console scheduled-task:run ``
 
+
 ## CLI / Cron integration
-***
 
 Alternatively, the repository allows to trigger the exporter via a command line.
 This is helpful when the project relies on server crons.
