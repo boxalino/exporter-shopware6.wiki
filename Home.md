@@ -15,5 +15,5 @@ Before you are able to run the exporter commands, the following dependencies mus
 3. CustomerComponentInterface (handles transactions data export logic)
 4. ProductStateRecognitionInterface (handles delta product export logic)
 
-As part of the package, there are defaults available which can be [integrated and declared as dependencies](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/exporter.xm).
+As part of the package, there are defaults available which can be [integrated and declared as dependencies](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/exporter.xml).
 
