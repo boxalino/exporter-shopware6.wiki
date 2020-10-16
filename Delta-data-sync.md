@@ -11,7 +11,9 @@ The available default logic is described in the [_ProductStateRecognition_](http
 
 If the products get updated otherwise (avoiding the Shopware6 Entity), create a custom _ProductStateRecognitionInterface_ dependency and **declare** it in your project configurations (as done [here](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/exporter.xml#L31) )
 
-2. Create the [ExporterDelta](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/ScheduledTask/ExporterDelta.php) & [ExporterDeltaHandler](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/ScheduledTask/ExporterDeltaHandler.php) in **your project** integration layer. The [Boxalino\Exporter\ScheduledTask\ExporterDeltaHandlerAbstract](https://github.com/boxalino/exporter-shopware6/blob/master/src/ScheduledTask/ExporterDeltaHandlerAbstract.php) can be used as a parent if it fits your project requirements. 
+2. Create the [ExporterDelta](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/ScheduledTask/ExporterDelta.php) & [ExporterDeltaHandler](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/ScheduledTask/ExporterDeltaHandler.php) in **your project** integration layer. 
+
+The [Boxalino\Exporter\ScheduledTask\ExporterDeltaHandlerAbstract](https://github.com/boxalino/exporter-shopware6/blob/master/src/ScheduledTask/ExporterDeltaHandlerAbstract.php) can be used as a parent if it fits your project requirements. 
 
 3. Declare the scheduled tasks (Shopware 6 standard) in the [DI XML](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/exporter/delta.xml)
 
