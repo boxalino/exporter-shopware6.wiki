@@ -3,7 +3,7 @@ This will allow for new products, new categories and new facet options to get sy
 
 In order to integrate a ScheduledTask for a full data sync, please follow the Shopware6 documentation or check the integration layer guidelines.
 
-**Check that the [**generic dependencies**](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/exporter.xml) are defined for exporter to run succesfully **
+**Check that the [**generic dependencies**](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/exporter.xml) are defined for exporter to run succesfully**
 
 ## Shopware6 ScheduledTask integration
 
