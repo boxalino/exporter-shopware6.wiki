@@ -15,7 +15,7 @@ In order to integrate a ScheduledTask for a full data sync, please follow the Sh
 4. Let the task manager run `` php bin/console scheduled-task:run ``
 
 
-## CLI / Cron integration
+## CLI run
 
 Alternatively, the repository allows to trigger the exporter via a command line.
 This is helpful when the project relies on server crons.
