@@ -10,7 +10,7 @@
 https://github.com/boxalino/exporter-shopware6/commit/1e5ef9065eab908fe45cbc8f79976e74bd2c22a6
 
 ### _tag 1.2.1_
-1. Exporter Configuration helper updated to remove dependency from [the framework layer]().
+1. Exporter Configuration helper updated to remove dependency from [the framework layer](https://github.com/boxalino/rtux-shopware).
 2. The exporter logs are in the _<project-root>/var/log/boxalino-exporter-<env>.log_ file
 
 **Commits**
