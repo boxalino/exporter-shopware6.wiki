@@ -2,7 +2,7 @@ With the use of Boxalino, there are the following data indexes available:
 1. production
 2. development
 
-This is decided based on the active configuration for the Sales Channel.
+This is decided based on the active configuration for the Sales Channel (**Use development data index** true/false)
 
 A few restrictions apply:
 1. there should be **no configuration differences** between data indexes (ex: same fields definitions)
