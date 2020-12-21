@@ -3,6 +3,14 @@ This will not add new products to the data index.
 
 In order to integrate a ScheduledTask for a delta data sync, please follow the Shopware6 documentation or check the integration layer guidelines.
 
+### Requirements
+1. The delta data sync must not run while a full data sync is being processed. This means:
+* depending on the store size, no delta must run up to 2h after a full data sync has been triggered
+* configure the required wait-time in the **RTUX Exporter** configurations : **Delta-Full Schedule Time (min)** property
+2. The deltas must run with a frequency of not much that once an hour or once every 30min
+* configure the required wait-time in the **RTUX Exporter** configurations : **Delta-Delta frequency (min)** property to 30
+
+
 ## Shopware6 ScheduledTask integration
 
 1. **Identify the delta logic for your setup**. 
