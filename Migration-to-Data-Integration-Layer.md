@@ -1,6 +1,8 @@
 This repository is due to be replaced by the new Data Integration (DI) Layer.
 https://github.com/boxalino/data-integration-shopware6/wiki
 
+> If you intend to migrate to the Data Integration structure, BigQuery driven, please communicate to Boxalino the account name. This is to validate that the BigQuery deployment is available for your service account.
+
 The migration is done in the integration layer (managed by the integration team):
 1. Remove the configured services from the integration layer
  * the exporter.xml https://github.com/boxalino/rtux-integration-shopware/blob/2.5.0/src/Resources/config/services/exporter.xml
